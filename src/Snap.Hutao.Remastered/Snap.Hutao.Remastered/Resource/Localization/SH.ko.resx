@@ -625,6 +625,9 @@
   <data name="ModelMetadataTowerWaveTypeWave99999" xml:space="preserve">
     <value>필드에 4명의 보물 사냥단 몬스터를 유지하고, 처치 시 즉시 리스폰합니다. 총 12마리.</value>
   </data>
+  <data name="ModelMetadataUnknownItemName" xml:space="preserve">
+    <value>未知物品</value>
+  </data>
   <data name="ModelNameValueDefaultDescription" xml:space="preserve">
     <value>캐릭터 쇼케이스 데이터를 업데이트하십시오.</value>
   </data>
@@ -1036,6 +1039,9 @@
   <data name="ServiceGachaLogItemMetadataNotFound" xml:space="preserve">
     <value>기원 아이템“{0}”의 메타데이터가 아직 업데이트되지 않았습니다. 잠시 후 다시 시도하세요</value>
   </data>
+  <data name="ServiceGachaLogFetchMetadataMissing" xml:space="preserve">
+    <value>以下祈愿物品的元数据尚未更新：{0}。这些记录及其之后的记录暂未保存，元数据更新后再次刷新即可补全</value>
+  </data>
   <data name="ServiceGachaLogUrlProviderAuthkeyRequestFailed" xml:space="preserve">
     <value>인증키 요청 실패</value>
   </data>
@@ -1427,6 +1433,9 @@
   </data>
   <data name="ViewControlStatisticsCardPurpleText" xml:space="preserve">
     <value>4성</value>
+  </data>
+  <data name="ViewControlStatisticsCardUnknownText" xml:space="preserve">
+    <value>未知（元数据尚未收录）</value>
   </data>
   <data name="ViewControlStatisticsCardToLastOrangeText" xml:space="preserve">
     <value>마지막 5성까지</value>
@@ -2129,6 +2138,9 @@
   </data>
   <data name="ViewModelCultivationEntryAddNoConsumptionWarning" xml:space="preserve">
     <value>어떤 재료도 소비하지 않음</value>
+  </data>
+  <data name="ViewModelCultivationEntryMetadataMissing" xml:space="preserve">
+    <value>元数据尚未收录该角色或武器，暂时无法计算养成材料</value>
   </data>
   <data name="ViewModelCultivationEntryAddSuccess" xml:space="preserve">
     <value>현재 육성 계획 추가에 성공했습니다</value>
