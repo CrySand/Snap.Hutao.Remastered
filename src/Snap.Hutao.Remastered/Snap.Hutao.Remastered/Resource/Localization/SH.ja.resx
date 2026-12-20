@@ -625,6 +625,9 @@
   <data name="ModelMetadataTowerWaveTypeWave99999" xml:space="preserve">
     <value>フィールド上に宝盗団を 4 体維持し、倒され次第入れ替えて、総計 12 個。</value>
   </data>
+  <data name="ModelMetadataUnknownItemName" xml:space="preserve">
+    <value>未知物品</value>
+  </data>
   <data name="ModelNameValueDefaultDescription" xml:space="preserve">
     <value>キャラクターラインナップを更新してください</value>
   </data>
@@ -1036,6 +1039,9 @@
   <data name="ServiceGachaLogItemMetadataNotFound" xml:space="preserve">
     <value>祈願アイテム「{0}」のメタデータがまだ更新されていません。しばらくしてから再試行してください</value>
   </data>
+  <data name="ServiceGachaLogFetchMetadataMissing" xml:space="preserve">
+    <value>以下祈愿物品的元数据尚未更新：{0}。这些记录及其之后的记录暂未保存，元数据更新后再次刷新即可补全</value>
+  </data>
   <data name="ServiceGachaLogUrlProviderAuthkeyRequestFailed" xml:space="preserve">
     <value>認証キーのリクエストに失敗しました。</value>
   </data>
@@ -1427,6 +1433,9 @@
   </data>
   <data name="ViewControlStatisticsCardPurpleText" xml:space="preserve">
     <value>星4</value>
+  </data>
+  <data name="ViewControlStatisticsCardUnknownText" xml:space="preserve">
+    <value>未知（元数据尚未收录）</value>
   </data>
   <data name="ViewControlStatisticsCardToLastOrangeText" xml:space="preserve">
     <value>前回の星5から</value>
@@ -2129,6 +2138,9 @@
   </data>
   <data name="ViewModelCultivationEntryAddNoConsumptionWarning" xml:space="preserve">
     <value>素材は消費されていません</value>
+  </data>
+  <data name="ViewModelCultivationEntryMetadataMissing" xml:space="preserve">
+    <value>元数据尚未收录该角色或武器，暂时无法计算养成材料</value>
   </data>
   <data name="ViewModelCultivationEntryAddSuccess" xml:space="preserve">
     <value>選択中の育成計画に正常に追加されました</value>
