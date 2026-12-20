@@ -625,6 +625,9 @@
   <data name="ModelMetadataTowerWaveTypeWave99999" xml:space="preserve">
     <value>維持場上 4 個盜寶團怪物，擊殺後立即取代，總數 12 個</value>
   </data>
+  <data name="ModelMetadataUnknownItemName" xml:space="preserve">
+    <value>未知物品</value>
+  </data>
   <data name="ModelNameValueDefaultDescription" xml:space="preserve">
     <value>請更新角色櫥窗資料</value>
   </data>
@@ -1036,6 +1039,9 @@
   <data name="ServiceGachaLogItemMetadataNotFound" xml:space="preserve">
     <value>祈願物品「{0}」的中繼資料尚未更新，請稍後重試</value>
   </data>
+  <data name="ServiceGachaLogFetchMetadataMissing" xml:space="preserve">
+    <value>以下祈愿物品的元数据尚未更新：{0}。这些记录及其之后的记录暂未保存，元数据更新后再次刷新即可补全</value>
+  </data>
   <data name="ServiceGachaLogUrlProviderAuthkeyRequestFailed" xml:space="preserve">
     <value>請求驗證金鑰失敗</value>
   </data>
@@ -1427,6 +1433,9 @@
   </data>
   <data name="ViewControlStatisticsCardPurpleText" xml:space="preserve">
     <value>四星</value>
+  </data>
+  <data name="ViewControlStatisticsCardUnknownText" xml:space="preserve">
+    <value>未知（元数据尚未收录）</value>
   </data>
   <data name="ViewControlStatisticsCardToLastOrangeText" xml:space="preserve">
     <value>距上個五星</value>
@@ -2129,6 +2138,9 @@
   </data>
   <data name="ViewModelCultivationEntryAddNoConsumptionWarning" xml:space="preserve">
     <value>未消耗任何材料</value>
+  </data>
+  <data name="ViewModelCultivationEntryMetadataMissing" xml:space="preserve">
+    <value>元数据尚未收录该角色或武器，暂时无法计算养成材料</value>
   </data>
   <data name="ViewModelCultivationEntryAddSuccess" xml:space="preserve">
     <value>已成功新增至目前養成計劃</value>
