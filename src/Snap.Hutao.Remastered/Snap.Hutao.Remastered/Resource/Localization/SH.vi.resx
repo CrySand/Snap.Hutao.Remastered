@@ -625,6 +625,9 @@
   <data name="ModelMetadataTowerWaveTypeWave99999" xml:space="preserve">
     <value>Duy trì 4 quái vật Đạo Bảo Đoàn trên sân, khi bị tiêu diệt sẽ được thay thế ngay lập tức, tổng cộng 12 con</value>
   </data>
+  <data name="ModelMetadataUnknownItemName" xml:space="preserve">
+    <value>未知物品</value>
+  </data>
   <data name="ModelNameValueDefaultDescription" xml:space="preserve">
     <value>Vui lòng cập nhật dữ liệu tủ trưng bày nhân vật</value>
   </data>
@@ -1036,6 +1039,9 @@
   <data name="ServiceGachaLogItemMetadataNotFound" xml:space="preserve">
     <value>Siêu dữ liệu của vật phẩm cầu nguyện “{0}” chưa được cập nhật, vui lòng thử lại sau</value>
   </data>
+  <data name="ServiceGachaLogFetchMetadataMissing" xml:space="preserve">
+    <value>以下祈愿物品的元数据尚未更新：{0}。这些记录及其之后的记录暂未保存，元数据更新后再次刷新即可补全</value>
+  </data>
   <data name="ServiceGachaLogUrlProviderAuthkeyRequestFailed" xml:space="preserve">
     <value>Yêu cầu xác thực &lt;0&gt; thất bại</value>
   </data>
@@ -1427,6 +1433,9 @@ Dung lượng còn trống: {2}</value>
   </data>
   <data name="ViewControlStatisticsCardPurpleText" xml:space="preserve">
     <value>4 Sao</value>
+  </data>
+  <data name="ViewControlStatisticsCardUnknownText" xml:space="preserve">
+    <value>未知（元数据尚未收录）</value>
   </data>
   <data name="ViewControlStatisticsCardToLastOrangeText" xml:space="preserve">
     <value>Lần 5 Sao trước</value>
@@ -2129,6 +2138,9 @@ Dung lượng còn trống: {2}</value>
   </data>
   <data name="ViewModelCultivationEntryAddNoConsumptionWarning" xml:space="preserve">
     <value>Không tiêu hao bất kỳ nguyên liệu nào</value>
+  </data>
+  <data name="ViewModelCultivationEntryMetadataMissing" xml:space="preserve">
+    <value>元数据尚未收录该角色或武器，暂时无法计算养成材料</value>
   </data>
   <data name="ViewModelCultivationEntryAddSuccess" xml:space="preserve">
     <value>Đã thêm thành công vào kế hoạch bồi dưỡng hiện tại</value>
