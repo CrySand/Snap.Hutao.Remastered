@@ -2140,7 +2140,7 @@ Ruang Tersedia: {2}</value>
     <value>Tidak ada bahan yang dikonsumsi</value>
   </data>
   <data name="ViewModelCultivationEntryMetadataMissing" xml:space="preserve">
-    <value>元数据尚未收录该角色或武器，暂时无法计算养成材料</value>
+    <value>Metadata karakter atau senjata tersebut belum tersedia dalam basis data, sehingga material pengembangan untuk sementara belum dapat dihitung</value>
   </data>
   <data name="ViewModelCultivationEntryAddSuccess" xml:space="preserve">
     <value>Berhasil ditambahkan ke rencana saat ini.</value>
